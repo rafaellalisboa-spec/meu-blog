@@ -1,41 +1,135 @@
-<style>
-       header{
-               background - color:#SAFF47;
-               color:#SA0092 ;               
-               text - align: center;
-               max - width: 800px;
-               margin: o auto;
-               padding: 16 px;
-             }
-main
-      background - color: # 5A0092;
-      color:#SAFF47;
-      text - align: center;
-      max - wicth: 800px;
-      margin: o auto;
-      padding: 16 px;
-    }
-  
-      img{
-          width:80 px;
-           height:80 px;
-         }
-       
-      </style>
-    </head>
+<!DOCTYPE html>
+<html lang="pt-br">
 
- <body>
-         <header>
-                  <h1> mundo do alto cuidado  </h1> 
-                  <p>
-         <header>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevBytes - Blog de Tecnologia</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 20px;
+        }
 
- <main>
-        <ing scr = “nome da foto” alt = “descrição  da imagem”>
-        <p> meu nome </p>
-        <p> uma apresentação </p>
-        <p> todo o texto da postagem.. </p>
-         
-        </main>
-    </lody>
+        header {
+            /* Cor principal: Azul Escuro */
+            background-color: #1e293b; 
+            /* Cor do texto */
+            color: #ffffff; 
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 20px auto;
+            padding: 24px;
+            border-radius: 8px;
+        }
+
+        main {
+            /* Cor secundária/fundo do conteúdo: Branco */
+            background-color: #ffffff; 
+            color: #333333; 
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 24px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        article {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 24px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        article:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .artigo-autor {
+            font-weight: bold;
+            color: #64748b;
+            font-size: 0.9rem;
+            margin: 4px 0 12px 0;
+        }
+
+        button {
+            background-color: #f1f5f9;
+            border: 1px solid #cbd5e1;
+            padding: 6px 12px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            margin-right: 8px;
+        }
+
+        button:hover {
+            background-color: #e2e8f0;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>DevBytes</h1>
+        <p>Vou compartilhar sobre desenvolvimento web, tecnologia e dicas de programação!</p>
+    </header>
+
+    <main>
+        <article>
+            <img src="https://via.placeholder.com/80" alt="Ilustração sobre desenvolvimento web com código na tela.">
+            <div>
+                <h2>Primeiros passos no desenvolvimento Web</h2>
+                <p class="artigo-autor">Por: Alex Silva</p>
+                <p>Boas-vindas ao meu novo blog! Aqui vou compartilhar minha jornada no mundo da programação, aprendizados diários e dicas práticas para iniciantes.</p>
+                <button>❤️ <span>0</span></button>
+                <button>👍 <span>0</span></button>
+            </div>
+        </article>
+
+        <article>
+            <img src="https://via.placeholder.com/80" alt="Logotipos das linguagens HTML, CSS e JavaScript.">
+            <div>
+                <h2>Por que aprender HTML, CSS e JavaScript?</h2>
+                <p class="artigo-autor">Por: Alex Silva</p>
+                <p>Essas três tecnologias são a base de quase tudo o que você vê na internet. Entender como elas funcionam juntas é o primeiro passo para criar sites incríveis.</p>
+                <button>❤️ <span>0</span></button>
+                <button>👍 <span>0</span></button>
+            </div>
+        </article>
+    </main>
+
+    <script>
+        const botoes = document.querySelectorAll("button");
+
+        botoes.forEach(function (botao) {
+            let curtiu = false;
+
+            botao.addEventListener("click", function botaoClicado() {
+                console.log("fui clicado");
+                let texto = botao.querySelector("span");
+
+                if (curtiu === false) {
+                    texto.textContent = parseInt(texto.textContent) + 1;
+                    curtiu = true;
+                } else {
+                    texto.textContent = parseInt(texto.textContent) - 1;
+                    curtiu = false;
+                }
+            });
+        });
+    </script>
+</body>
+
 </html>
